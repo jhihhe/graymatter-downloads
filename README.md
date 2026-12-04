@@ -23,7 +23,7 @@ license to try them.
 
 ## Download and check the complete package
 
-- [PDF preview 0.1.0 — release files and setup notes](https://github.com/jhihhe/graymatter-downloads/releases/tag/pdf-windows-v0.1.0-preview.13b8514f)
+- [PDF preview 0.1.0 (3108ab08) — release files and setup notes](https://github.com/jhihhe/graymatter-downloads/releases/tag/pdf-windows-v0.1.0-preview.3108ab08)
 - [Folder preview 0.1.1 — release files and setup notes](https://github.com/jhihhe/graymatter-downloads/releases/tag/folder-windows-v0.1.1-preview.356803b)
 
 Choose the named application ZIP under **Assets**, plus its matching
